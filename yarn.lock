@@ -5284,13 +5284,12 @@ gatsby-source-filesystem@^2.0.27:
     valid-url "^1.0.9"
     xstate "^3.1.0"
 
-"gatsby-source-ical@github:dirtyredz/gatsby-source-ical":
-  version "0.0.0-development"
-  uid "2aca4f04dd2320c478e771d0db820d4ed4d9123f"
-  resolved "https://codeload.github.com/dirtyredz/gatsby-source-ical/tar.gz/2aca4f04dd2320c478e771d0db820d4ed4d9123f"
+gatsby-source-ical@^1.1.0:
+  version "1.1.0"
+  resolved "https://registry.yarnpkg.com/gatsby-source-ical/-/gatsby-source-ical-1.1.0.tgz#722f5ac73fbaebb35abcc1be2accc3b558f30901"
+  integrity sha512-amPzj/Fw3ywMwBspZyEEAEG+LM3qDbQxNJpXuuEVndwjSTIFTeJY7PagYiwT4bOuVWNiwVgjnA7JkB2an4Kjhg==
   dependencies:
     "@babel/runtime" "^7.1.2"
-    moment-timezone "^0.5.25"
     node-ical "^0.8.0"
     util.promisify "^1.0.0"
 
